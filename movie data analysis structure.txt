@@ -1,0 +1,12 @@
+movie-data-analysis
+│
+├── data
+│   movies_dataset.csv
+│
+├── sql
+│   movie_queries.sql
+│
+├── dashboard
+│   tableau_dashboard.png
+│
+└── README.md
